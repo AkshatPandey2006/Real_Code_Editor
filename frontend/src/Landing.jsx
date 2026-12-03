@@ -722,7 +722,7 @@ export default function Landing({ initialRoom, notice, onEnter }) {
           <div className="head rv">
             <div className="eyebrow">FAQ</div>
             <h2>Questions, <em>answered.</em></h2>
-            <p className="sub">Can&apos;t find what you need? Read our GitHub.</p>
+            <p className="sub">Can&apos;t find what you need? Read on GitHub.</p>
           </div>
           <div className="faq rv">
             {FAQ.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
